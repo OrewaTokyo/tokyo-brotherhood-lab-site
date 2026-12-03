@@ -1,7 +1,47 @@
 {
-  "updated_at": "2026-12-02T03:03:09Z",
+  "updated_at": "2026-12-03T02:39:56Z",
   "source": "https://github.com/tokyo720022-create/What-Next/releases",
   "releases": [
+    {
+      "tag_name": "v3.0.0-b218",
+      "name": "What Next? v3.0.0-b218",
+      "body": "Installs over the previous version: same signing key (SHA-256 c2198c9ebde534385ad8bff490994676b9bebf74b550d36fb662bfe802a2cc72), version code 1603515, release build. Native add-ons (yes = secure login storage and background alerts, secure = login storage only, no = neither): yes.\n\n**Full Changelog**: https://github.com/OrewaTokyo/What-Next/compare/v3.0.0-b212...v3.0.0-b218",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/OrewaTokyo/What-Next/releases/tag/v3.0.0-b218",
+      "published_at": "2026-12-02T11:30:27Z",
+      "assets": [
+        {
+          "name": "WhatNext-v3.0.0-b218.apk",
+          "size": 10557022,
+          "download_count": 3,
+          "browser_download_url": "https://github.com/OrewaTokyo/What-Next/releases/download/v3.0.0-b218/WhatNext-v3.0.0-b218.apk",
+          "created_at": "2026-12-02T11:30:26Z",
+          "updated_at": "2026-12-02T11:30:27Z",
+          "digest": "sha256:291b454dc31308f6918a2a4aba19e400217ab3bda07b3ef769ba8b7ead3e0cc3"
+        }
+      ]
+    },
+    {
+      "tag_name": "v3.0.0-b212",
+      "name": "What Next? v3.0.0-b212",
+      "body": "Installs over the previous version: same signing key (SHA-256 c2198c9ebde534385ad8bff490994676b9bebf74b550d36fb662bfe802a2cc72), version code 1603202, release build. Native add-ons (yes = secure login storage and background alerts, secure = login storage only, no = neither): yes.\n\n**Full Changelog**: https://github.com/OrewaTokyo/What-Next/compare/v3.0.0-b208...v3.0.0-b212",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/OrewaTokyo/What-Next/releases/tag/v3.0.0-b212",
+      "published_at": "2026-12-02T06:18:16Z",
+      "assets": [
+        {
+          "name": "WhatNext-v3.0.0-b212.apk",
+          "size": 10546655,
+          "download_count": 1,
+          "browser_download_url": "https://github.com/OrewaTokyo/What-Next/releases/download/v3.0.0-b212/WhatNext-v3.0.0-b212.apk",
+          "created_at": "2026-12-02T06:18:14Z",
+          "updated_at": "2026-12-02T06:18:15Z",
+          "digest": "sha256:7177dfa361371231355fd92315e4968c2069d78fc24fc7deaa73271ebb67f2c2"
+        }
+      ]
+    },
     {
       "tag_name": "v3.0.0-b208",
       "name": "What Next? v3.0.0-b208",
@@ -14,7 +54,7 @@
         {
           "name": "WhatNext-v3.0.0-b208.apk",
           "size": 10524255,
-          "download_count": 1,
+          "download_count": 2,
           "browser_download_url": "https://github.com/OrewaTokyo/What-Next/releases/download/v3.0.0-b208/WhatNext-v3.0.0-b208.apk",
           "created_at": "2026-12-01T11:21:45Z",
           "updated_at": "2026-12-01T11:21:46Z",
@@ -34,7 +74,7 @@
         {
           "name": "WhatNext-v3.0.0-b201.apk",
           "size": 10519613,
-          "download_count": 4,
+          "download_count": 5,
           "browser_download_url": "https://github.com/OrewaTokyo/What-Next/releases/download/v3.0.0-b201/WhatNext-v3.0.0-b201.apk",
           "created_at": "2026-12-01T05:01:49Z",
           "updated_at": "2026-12-01T05:01:50Z",
