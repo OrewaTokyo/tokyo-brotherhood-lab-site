@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-17T09:59:24Z",
+  "updated_at": "2026-12-17T17:56:43Z",
   "source": "https://github.com/tokyo720022-create/What-Next/releases",
   "releases": [
+    {
+      "tag_name": "v3.0.0-b228",
+      "name": "What Next? v3.0.0-b228",
+      "body": "Installs over the previous version: same signing key (SHA-256 c2198c9ebde534385ad8bff490994676b9bebf74b550d36fb662bfe802a2cc72), version code 1625082, release build. Native add-ons (yes = secure login storage and background alerts, secure = login storage only, no = neither): yes.\n\n## What's Changed\n* Unpack site.zip by @OrewaTokyo in https://github.com/OrewaTokyo/What-Next/pull/13\n\n\n**Full Changelog**: https://github.com/OrewaTokyo/What-Next/compare/v3.0.0-b218...v3.0.0-b228",
+      "prerelease": false,
+      "draft": false,
+      "html_url": "https://github.com/OrewaTokyo/What-Next/releases/tag/v3.0.0-b228",
+      "published_at": "2026-12-17T10:57:42Z",
+      "assets": [
+        {
+          "name": "WhatNext-v3.0.0-b228.apk",
+          "size": 10565393,
+          "download_count": 1,
+          "browser_download_url": "https://github.com/OrewaTokyo/What-Next/releases/download/v3.0.0-b228/WhatNext-v3.0.0-b228.apk",
+          "created_at": "2026-12-17T10:57:40Z",
+          "updated_at": "2026-12-17T10:57:41Z",
+          "digest": "sha256:50fda579f38638e3aca3e6108f8a6ca0330b3a492e0513c1b28289d3e6aa0932"
+        }
+      ]
+    },
     {
       "tag_name": "v3.0.0-b224",
       "name": "What Next? v3.0.0-b224",
